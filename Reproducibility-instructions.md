@@ -7,7 +7,8 @@ Once installed noWorkflow, you must download the three [PyPOFacets' scripts](htt
 After, at the command line (in any terminal), in the same folder of the scripts, data input files and folders with the 3d models, type the commands as follows:
 * To run PyPOFacets Monolithic Mode:
 
-now run -e Tracer pypofacets_monolithic.py MODEL input_data_file_00x.dat
+_now run -e Tracer pypofacets_monolithic.py MODEL input_data_file_00x.dat_
+
 Instead MODEL, you must type one of the models available (BOX or PLATE) and in the last parameter, you must choose the input data file 1 (input_data_file_001.dat) or 2 (input_data_file_002.dat).
 
 
