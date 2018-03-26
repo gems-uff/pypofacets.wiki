@@ -9,6 +9,10 @@ After, at the command line (in any terminal), in the same folder of the scripts,
 
 _$ now run -e Tracer pypofacets_monolithic.py MODEL input_data_file_00x.dat_
 
-Instead MODEL, you must type one of the models available (BOX or PLATE) and in the last parameter, you must choose the input data file 1 (input_data_file_001.dat) or 2 (input_data_file_002.dat).
+* To run PyPOFacets Modular Mode:
+
+_$ now run -e Tracer pypofacets_modular.py MODEL input_data_file_00x.dat_
+
+In both cases, instead MODEL, you must type one of the models available (BOX or PLATE) and in the last parameter, you must choose the input data file 1 (input_data_file_001.dat) or 2 (input_data_file_002.dat).
 
 
