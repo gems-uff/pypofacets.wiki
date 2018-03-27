@@ -19,17 +19,17 @@ These commands will gather the provenance on the noWorkflow's infrastructure. No
 
 1. First of all, you must know which are the trials:
 
-_$ now list
+_$ now list_
 
 2. Now, you must choose one of the trials and typing the commando as follows to generate the .dot file with the dataflow:
 
-_$ now dataflow x > xpto.dot
+_$ now dataflow x > xpto.dot_
 
 Where x is the number of the trial (output of the step 1) and xpto is the name that you chose to the file .dot.
 
-3. After, you must generate a graphic view to the dataflow (Graphviz visualization software is necessary), typing the command:
+3. After, you must generate a graphic view to the dataflow (the visualization software [Graphviz](https://www.graphviz.org) is necessary), typing the command:
 
-_$ dot -T png xpto.dot -o xpto.png
+_$ dot -T png xpto.dot -o xpto.png_
 
 You can choose another Graphviz engine like svg, for example, to generate a graphic output in other format, changing in the previous command the two instances of png by svg.
 
