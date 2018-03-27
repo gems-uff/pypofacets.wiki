@@ -68,7 +68,7 @@ The file `graph2.dot` contains the provenance of the modular script.
 
 The `now dataflow` command provides some filter parameters that you can play with. Please check the options with `now dataflow -h`. 
 
-You can now use [Graphviz](https://www.graphviz.org) to generate a PDF or SVG, for instance. The following command transforms `graph1.dot` into a PNG file:
+You can now use [Graphviz](https://www.graphviz.org) to generate a PNG or SVG, for instance. The following command transforms `graph1.dot` into a PNG file:
 
 ``
 $ dot -T png graph1.dot -o graph1.png
