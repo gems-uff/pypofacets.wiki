@@ -1,5 +1,3 @@
-# Reproducibility Instructions
-
 ## Pre-condition 
 To be able to run our scripts, please make sure you have noWorkflow. Installation instructions are available at the [noWorkflow's page](https://github.com/gems-uff/noworkflow).
 
