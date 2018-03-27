@@ -1,40 +1,83 @@
-* Reproducibility instructions
+# Reproducibility Instructions
 
-To run our scripts, it is first necessary to install noWorkflow. All instructions are available on the [noWorkflow GitHub's page](https://github.com/gems-uff/noworkflow).
+## Pre-condition 
+To be able to run our scripts, please make sure you have noWorkflow. Installation instructions are available at the [noWorkflow's page](https://github.com/gems-uff/noworkflow).
 
-Once installed noWorkflow, you must download the three [PyPOFacets' scripts](https://github.com/gems-uff/pypofacets/wiki/The-Python-scripts), the input parameters through input data files [input_data_file_001.dat](https://github.com/gems-uff/pypofacets/blob/master/input_data_file_001.dat) and [input_data_file_002.dat](https://github.com/gems-uff/pypofacets/blob/master/input_data_file_002.dat), and the folders with the 3d models, BOX and PLATE, in the [PyPOFacets root's repository](https://github.com/gems-uff/pypofacets). A complete package to run this tutorial is available at this link: [Reproducibility Package](https://github.com/gems-uff/pypofacets/blob/master/PyPOFacetsReproducibilityPackage.zip?raw=true).
+## Step 1: Download the scripts and input files  
 
-After, at the command line (in any terminal), in the same folder of the scripts, data input files and folders with the 3d models, type the commands as follows:
-* To run PyPOFacets Monolithic Mode:
+We provide a [zip file](https://github.com/gems-uff/pypofacets/blob/master/PyPOFacetsReproducibilityPackage.zip?raw=true) containing the three versions of PyPOFacet (monolithic annotated for YesWorkflow, monolithic with no annotation, and modular). If you prefer, you can download each file separately, as follows: 
 
-_$ now run -e Tracer pypofacets_monolithic.py MODEL input_data_file_00x.dat_
+* [PyPOFacets' scripts](https://github.com/gems-uff/pypofacets/wiki/The-Python-scripts)
+* Input file [input_data_file_001.dat](https://github.com/gems-uff/pypofacets/blob/master/input_data_file_001.dat)
+* Input file [input_data_file_002.dat](https://github.com/gems-uff/pypofacets/blob/master/input_data_file_002.dat)
+* Folder with the 3d models, BOX and PLATE (please find it at [PyPOFacets root's repository](https://github.com/gems-uff/pypofacets)
 
-* To run PyPOFacets Modular Mode:
+## Step 2: Run the monolithic script 
 
-_$ now run -e Tracer pypofacets_modular.py MODEL input_data_file_00x.dat_
+To run the monolithic script, please use noWorkflow. In the following command, please replace `MODEL` by one of the two alternatives (`BOX` or `PLATE`) and `input_data_file_00x.dat` by one of the two input files (`input_data_file_001.dat` or `input_data_file_002.dat`). 
 
-In both cases, instead MODEL, you must type one of the models available (BOX or PLATE) and in the last parameter, you must choose the input data file 1 (input_data_file_001.dat) or 2 (input_data_file_002.dat).
+``
+$ now run -e Tracer monolithic_pypofacets.py MODEL input_data_file_00x.dat
+``
 
-These commands will gather the provenance on the noWorkflow's infrastructure. To see other filter options type: _$ now run -h_.
+The `-e Tracer` option tell noWorkflow we want to capture variable values using Program Slicing (please check the [noWorkflow IPAW 2016 paper](https://github.com/gems-uff/noworkflow/raw/master/docs/ipaw2016b.pdf) for details). There are also other execution options (you can check then by using `now run -h`), but in our paper, we ran this exact command: 
 
-Now you must generate the dataflow to see the provenance graphs to the monolithic and/or modular version. This is achieved typing the commands:
+``
+$ now run -e Tracer monolithic_pypofacets.py BOX input_data_file_002.dat
+``
 
-1. First of all, you must know which are the trials:
+## Step 3: Run the modular script 
 
-_$ now list_
+Run the modular script also using noWorkflow. The choices of parameters are the same ones available for Step 2 above.  
 
-2. Now, you must choose one of the trials and type the command as follows to generate the .dot file with the dataflow:
+``
+$ now run -e Tracer modular_pypofacets.py MODEL input_data_file_00x.dat
+``
 
-_$ now dataflow x > xpto.dot_
+In the paper, the exact command we run was the following: 
 
-Where x is the number of the trial (output of step 1) and xpto is the name that you chose to the file .dot. To see other filter options type: _$ now dataflow -h_
+``
+$ now run -e Tracer modular_pypofacets.py BOX input_data_file_002.dat
+``
 
-3. After, you must generate a graphic view to the dataflow (the visualization software [Graphviz](https://www.graphviz.org) is necessary), typing the command:
+## Step 4: Generate provenance graphs 
 
-_$ dot -T png xpto.dot -o xpto.png_
+Steps 2 and 3 run the script and collect provenance. To generate the provenance graphs of these executions, you need to use the `now dataflow` command. This command receives as input the trial number. If you just run the two scripts once, in the order they appear here, Step 2 will generate Trial 1, and Step 3 will generate Trial 2. If you run then more than once, then you will need to know the trial number you are interested in. You can use the `now list` command to get a list of all the available trials. 
 
-You can choose another Graphviz's engine like svg, for example, to generate a graphics output in another format, changing in the previous command the two instances of _png_ by _svg_.
+``
+$ now list
+``
 
-The YesWorkflow monolithic script is the same pypofacets_monolithic.py instrumented with YesWorkflow annotations. Thus, the provenance of both scripts is the same on noWorkflow. But, to generate a YesWorkflow graph, the easiest way is to copy the YesWorkflow script and past to the [YesWorkflow Web Editor](http://absflow.westus.cloudapp.azure.com), to generate the dot or graphics output to compare with the generated by noWorkflow.
+Once you know which trial you are interested in, you can run the following command to generate the a .dot file containing the provenance graph of that trial. In the command below please replace TRIAL by the trial number, and `graph.dot` by the desired output file name. 
+
+``
+$ now dataflow TRIAL > graph.dot
+``
+
+In our paper, since we run only two trials, we run the following commands: 
+
+``
+$ now dataflow 1 > graph1.dot
+``
+
+The file `graph1.dot` contains the provenance of the monolithic script. 
+
+``
+$ now dataflow 2 > graph2.dot
+``
+
+The file `graph2.dot` contains the provenance of the modular script. 
+
+The `now dataflow` command provides some filter parameters that you can play with. Please check the options with `now dataflow -h`. 
+
+You can now use [Graphviz](https://www.graphviz.org) to generate a PDF or SVG, for instance. The following command transforms graph1.dot into a PNG file:
+
+``
+$ dot -T png graph1.dot -o graph1.png
+`` 
+
+Step 5: Generate the YesWorkflow graph 
+ 
+The YesWorkflow monolithic script is the same monolithic_pypofacets.py. The only difference is that it contains YesWorkflow annotations. Thus, the provenance of both scripts is the same on noWorkflow. To generate the corresponding YesWorkflow graph, the easiest way is to copy the [annotated YesWorkflow script](https://github.com/gems-uff/pypofacets/blob/master/yw_monolithicpypofacets.py) and paste it into the [YesWorkflow Web Editor](http://absflow.westus.cloudapp.azure.com).
 
 
