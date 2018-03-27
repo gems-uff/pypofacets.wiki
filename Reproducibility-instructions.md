@@ -15,7 +15,7 @@ _$ now run -e Tracer pypofacets_modular.py MODEL input_data_file_00x.dat_
 
 In both cases, instead MODEL, you must type one of the models available (BOX or PLATE) and in the last parameter, you must choose the input data file 1 (input_data_file_001.dat) or 2 (input_data_file_002.dat).
 
-These commands will gather the provenance on the noWorkflow infrastructure. Now you must generate the dataflow to see the provenance graphs to the monolithic and/or modular versions. This is achieved typing the commands:
+These commands will gather the provenance on the noWorkflow's infrastructure. Now you must generate the dataflow to see the provenance graphs to the monolithic and/or modular versions. This is achieved typing the commands:
 
 1. First of all, you must know which are the trials:
 
