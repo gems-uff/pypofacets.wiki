@@ -74,7 +74,7 @@ You can now use [Graphviz](https://www.graphviz.org) to generate a PDF or SVG, f
 $ dot -T png graph1.dot -o graph1.png
 `` 
 
-Step 5: Generate the YesWorkflow graph 
+## Step 5: Generate the YesWorkflow graph 
  
 The YesWorkflow monolithic script is the same monolithic_pypofacets.py. The only difference is that it contains YesWorkflow annotations. Thus, the provenance of both scripts is the same on noWorkflow. To generate the corresponding YesWorkflow graph, the easiest way is to copy the [annotated YesWorkflow script](https://github.com/gems-uff/pypofacets/blob/master/yw_monolithicpypofacets.py) and paste it into the [YesWorkflow Web Editor](http://absflow.westus.cloudapp.azure.com).
 
