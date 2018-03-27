@@ -12,7 +12,7 @@ We provide a [zip file](https://github.com/gems-uff/pypofacets/blob/master/PyPOF
 
 ## Step 2: Run the monolithic script 
 
-To run the monolithic script, please use noWorkflow. In the following command, please replace `MODEL` by one of the two alternatives (`BOX` or `PLATE`) and `input_data_file_00x.dat` by one of the two input files (`input_data_file_001.dat` or `input_data_file_002.dat`). 
+To run the monolithic script, please use noWorkflow. In the following command, please replace `MODEL` by one of the two alternatives (`BOX` or `PLATE`) and `input_data_file_00x.dat` by one of the two provided input files (`input_data_file_001.dat` or `input_data_file_002.dat`). 
 
 ``
 $ now run -e Tracer monolithic_pypofacets.py MODEL input_data_file_00x.dat
