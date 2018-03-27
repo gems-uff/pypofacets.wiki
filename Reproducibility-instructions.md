@@ -8,7 +8,7 @@ We provide a [zip file](https://github.com/gems-uff/pypofacets/blob/master/PyPOF
 * [PyPOFacets' scripts](https://github.com/gems-uff/pypofacets/wiki/The-Python-scripts)
 * Input file [input_data_file_001.dat](https://github.com/gems-uff/pypofacets/blob/master/input_data_file_001.dat)
 * Input file [input_data_file_002.dat](https://github.com/gems-uff/pypofacets/blob/master/input_data_file_002.dat)
-* Folder with the 3d models, BOX and PLATE (please find it at [PyPOFacets root's repository](https://github.com/gems-uff/pypofacets)
+* Folder with the 3d models, BOX and PLATE (please find it at [PyPOFacets root's repository](https://github.com/gems-uff/pypofacets))
 
 ## Step 2: Run the monolithic script 
 
@@ -40,7 +40,7 @@ $ now run -e Tracer modular_pypofacets.py BOX input_data_file_002.dat
 
 ## Step 4: Generate provenance graphs 
 
-Steps 2 and 3 run the script and collect provenance. To generate the provenance graphs of these executions, you need to use the `now dataflow` command. This command receives as input the trial number. If you just run the two scripts once, in the order they appear here, Step 2 will generate Trial 1, and Step 3 will generate Trial 2. If you run then more than once, then you will need to know the trial number you are interested in. You can use the `now list` command to get a list of all the available trials. 
+Steps 2 and 3 run the script and collect provenance. To generate the provenance graphs of these executions, you need to use the `now dataflow` command. This command receives as input the trial number. If you just run the two scripts once, in the order they appear here, Step 2 will generate Trial 1, and Step 3 will generate Trial 2. If you run them more than once, then you will need to know the trial number you are interested in. You can use the `now list` command to get a list of all the available trials. 
 
 ``
 $ now list
