@@ -35,7 +35,7 @@ $ now run -e Tracer modular_pypofacets.py MODEL input_data_file_00x.dat
 In the paper, the exact command we run was the following: 
 
 ``
-$ now run -e Tracer modular_pypofacets.py BOX input_data_file_002.dat
+$ now run -e Tracer -d 1 modular_pypofacets.py BOX input_data_file_002.dat
 ``
 
 ## Step 4: Generate provenance graphs 
