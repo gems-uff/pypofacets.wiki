@@ -3,7 +3,7 @@ To be able to run our scripts, please make sure you have noWorkflow. Installatio
 
 ## Step 1: Download the scripts and input files  
 
-We provide a [zip file](https://github.com/gems-uff/pypofacets/blob/master/PyPOFacetsReproducibilityPackage.zip?raw=true) containing the three versions of PyPOFacet (monolithic annotated for YesWorkflow, monolithic with no annotation, and modular). If you prefer, you can download each file separately, as follows: 
+We provide a [zip file](https://github.com/gems-uff/pypofacets/blob/master/PyPOFacetsReproducibilityPackage.zip?raw=true) containing the three versions of PyPOFacets (monolithic annotated for YesWorkflow, monolithic with no annotation, and modular), two input files to load the running parameters and two folders with the 3d models, BOX and PLATE. If you prefer, you can download each file separately, as follows: 
 
 * [PyPOFacets' scripts](https://github.com/gems-uff/pypofacets/wiki/The-Python-scripts)
 * Input file [input_data_file_001.dat](https://github.com/gems-uff/pypofacets/blob/master/input_data_file_001.dat)
