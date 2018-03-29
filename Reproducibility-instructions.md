@@ -95,47 +95,30 @@ For the purpose of optimizing the graph visualization, one optional step is to m
 After performing the commands with "dataflow" in step 4, open the .dot files, and to:
 - The monolithic case, change the first few lines of the .dot file from:
 
-``digraph dependency {
-``    rankdir=RL;
-``    node[fontsize=True]
-
+_digraph dependency {_
+    _rankdir=RL;_
+    _node[fontsize=True]_
 
  to
 
-    ``
-    digraph dependency {
-
-        rankdir=TB;
-
-        ranksep=16;
-
-        node[fontsize=20]
-    ``
-
+_digraph dependency {_
+    _rankdir=TB;_
+    _ranksep=16;_
+    _node[fontsize=20]_
+    
 - The modular case, change the first few lines of the .dot file from:
 
-    ``
-    digraph dependency {
-
-        rankdir=RL;
-
-        node[fontsize=True]
-    ``
+_digraph dependency {_
+    _rankdir=RL;_
+    _node[fontsize=True]_
 
  to
 
-    ``
-    digraph dependency {
-
-        rankdir=BT;
-
-        ranksep=1;
-
-        fontname=Helvetica;
-
-        node[fontsize=26]
-    ``
-
+_digraph dependency {_
+    _rankdir=BT;_
+    _ranksep=1;_
+    _fontname=Helvetica;_
+    _node[fontsize=26]_
 
 After, save the .dot files and perform again the commands with "dot -T" in step 4 to generate the graphs with an optimizing view.
 
