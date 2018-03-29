@@ -104,9 +104,9 @@ digraph dependency \{
  to
 
 digraph dependency {
-    rankdir=TB;
-    ranksep=16;
-    node[fontsize=20]
+   rankdir=TB;
+   ranksep=16;
+   node[fontsize=20]
 
 
 - The modular case, change the first few lines of the .dot file from:
