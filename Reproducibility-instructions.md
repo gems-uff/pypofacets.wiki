@@ -9,7 +9,7 @@ Matplotlib is the main Python library to plot data and generate graphs in your P
 
 The easiest way to install NumPy and Matplotlib is through [pip package manager](https://pip.pypa.io/en/stable), typing the commands "pip install numpy" and "pip install matplotlib". Pip is the main package management system used to install and manage software packages written in Python.
 
-PS: Could be necessary run the previous commands with administrative privileges. 
+PS: Could be necessary run the previous commands with administrator privileges. 
 
 ## Step 1: Download the scripts and input files  
 
