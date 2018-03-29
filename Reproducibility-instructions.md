@@ -104,8 +104,11 @@ digraph dependency \{
  to
 
 digraph dependency {
-   rankdir=TB;
+   
+rankdir=TB;
+
    ranksep=16;
+
    node[fontsize=20]
 
 
