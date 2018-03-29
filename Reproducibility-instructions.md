@@ -97,9 +97,9 @@ After performing the commands with ``dataflow`` in step 4, open the .dot files, 
 
 digraph dependency \{
 
-    rankdir=RL;
+   rankdir=RL;
 
-    node[fontsize=True]
+   node[fontsize=True]
 
  to
 
