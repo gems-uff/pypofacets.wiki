@@ -97,7 +97,9 @@ After performing the commands with "dataflow" in step 4, open the .dot files, an
 
     ``
     digraph dependency {
+
         rankdir=RL;
+
         node[fontsize=True]
     ``
 
@@ -105,8 +107,11 @@ After performing the commands with "dataflow" in step 4, open the .dot files, an
 
     ``
     digraph dependency {
+
         rankdir=TB;
+
         ranksep=16;
+
         node[fontsize=20]
     ``
 
@@ -114,7 +119,9 @@ After performing the commands with "dataflow" in step 4, open the .dot files, an
 
     ``
     digraph dependency {
+
         rankdir=RL;
+
         node[fontsize=True]
     ``
 
@@ -122,9 +129,13 @@ After performing the commands with "dataflow" in step 4, open the .dot files, an
 
     ``
     digraph dependency {
+
         rankdir=BT;
+
         ranksep=1;
+
         fontname=Helvetica;
+
         node[fontsize=26]
     ``
 
