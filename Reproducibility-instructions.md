@@ -92,39 +92,39 @@ The YesWorkflow monolithic script is the same monolithic_pypofacets.py. The only
 
 For the purpose of optimizing the graph visualization, one optional step is to modify and add some parameters in the .dot file.
 
-After performing the commands with ``dataflow`` in step 4, open the .dot files, and to:
-- The monolithic case, change the first few lines of the .dot file from:
+After performing the commands with ``dataflow`` in step 4, open the .dot files, and to the:
+- Monolithic case, change the first few lines of the .dot file from:
 ```
-digraph dependency \{
+   digraph dependency {
+      rankdir=RL;
+      node[fontsize=True]
+```
+ to
+```
+   digraph dependency {
+      rankdir=TB;
+      ranksep=16;
+      node[fontsize=20]
+```
 
-   rankdir=RL;
 
-   node[fontsize=True]
+- Modular case, change the first few lines of the .dot file from:
+
+```
+   digraph dependency {
+      rankdir=RL;
+      node[fontsize=True]
 ```
  to
 
-digraph dependency {
-   
-rankdir=TB;
+```
+   digraph dependency {
+      rankdir=BT;
+      ranksep=1;
+      fontname=Helvetica;
+      node[fontsize=26]
+```
 
-   ranksep=16;
-
-   node[fontsize=20]
-
-
-- The modular case, change the first few lines of the .dot file from:
-
-digraph dependency {
-    rankdir=RL;
-    node[fontsize=True]
-
- to
-
-digraph dependency {
-    rankdir=BT;
-    ranksep=1;
-    fontname=Helvetica;
-    node[fontsize=26]
 
 
 After, save the .dot files and perform again the commands with ``dot -T`` in step 4 to generate the graphs with an optimizing view.
