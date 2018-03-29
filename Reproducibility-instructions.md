@@ -95,7 +95,7 @@ For the purpose of optimizing the graph visualization, one optional step is to m
 After performing the commands with ``dataflow`` in step 4, open the .dot files, and to:
 - The monolithic case, change the first few lines of the .dot file from:
 
-digraph dependency {
+{digraph dependency {
 
     rankdir=RL;
 
