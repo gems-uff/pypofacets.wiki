@@ -1,4 +1,4 @@
-## Pre-condition 
+## Pre-conditions
 To be able to run our scripts, please make sure you have noWorkflow. Installation instructions are available at the [noWorkflow's page](https://github.com/gems-uff/noworkflow). NoWorkflow current stable version works on Python version 2.7.
 
 In addition, as in most scientific experiments in Python, you need to install Python [NumPy](http://www.numpy.org) and [Matplotlib](https://matplotlib.org) libraries.
