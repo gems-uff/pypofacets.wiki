@@ -125,8 +125,6 @@ After performing the commands with ``dataflow`` in step 4, open the .dot files, 
       node[fontsize=26]
 ```
 
-
-
 After, save the .dot files and perform again the commands with ``dot -T`` in step 4 to generate the graphs with an optimizing view.
 
 
