@@ -5,7 +5,7 @@ In addition, as in most scientific experiments in Python, you need to install Py
 
 NumPy is the fundamental package for scientific computing with Python, provide capabilities to easily manipulating numbers and specific data structures to use in your experiments.
 
-Matplotlib is the main Python library to plot data and generate a graph in your Python experiment.
+Matplotlib is the main Python library to plot data and generate graphs in your Python experiments.
 
 The easiest way to install NumPy and Matplotlib is through [pip package manager](https://pip.pypa.io/en/stable), typing the commands "pip install numpy" and "pip install matplotlib". Pip is the main package management system used to install and manage software packages written in Python.
 
