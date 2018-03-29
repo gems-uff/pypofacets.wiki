@@ -96,11 +96,13 @@ After performing the commands with "dataflow" in step 4, open the .dot files, an
 - The monolithic case, change the first few lines of the .dot file from:
 
 ``
+
     digraph dependency {
 
         rankdir=RL;
 
         node[fontsize=True]
+
 ``
 
  to
