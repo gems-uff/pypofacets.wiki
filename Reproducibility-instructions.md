@@ -7,7 +7,7 @@ NumPy is the fundamental package for scientific computing with Python, provide c
 
 Matplotlib is the main Python library to plot data and generate graphs in your Python experiments.
 
-The easiest way to install NumPy and Matplotlib is through [pip package manager](https://pip.pypa.io/en/stable), typing the commands ``pip install numpy`` and "pip install matplotlib". Pip is the main package management system used to install and manage software packages written in Python.
+The easiest way to install NumPy and Matplotlib is through [pip package manager](https://pip.pypa.io/en/stable), typing the commands ``pip install numpy`` and ``pip install matplotlib``. Pip is the main package management system used to install and manage software packages written in Python.
 
 PS: Could be necessary run the previous commands with administrator privileges. 
 
@@ -92,7 +92,7 @@ The YesWorkflow monolithic script is the same monolithic_pypofacets.py. The only
 
 For the purpose of optimizing the graph visualization, one optional step is to modify and add some parameters in the .dot file.
 
-After performing the commands with "dataflow" in step 4, open the .dot files, and to:
+After performing the commands with ``dataflow`` in step 4, open the .dot files, and to:
 - The monolithic case, change the first few lines of the .dot file from:
 
 _digraph dependency {_
@@ -120,7 +120,7 @@ _digraph dependency {_
     _fontname=Helvetica;_
     _node[fontsize=26]_
 
-After, save the .dot files and perform again the commands with "dot -T" in step 4 to generate the graphs with an optimizing view.
+After, save the .dot files and perform again the commands with ``dot -T`` in step 4 to generate the graphs with an optimizing view.
 
 
 
