@@ -13,7 +13,7 @@ PS: Could be necessary run the previous commands with administrator privileges.
 
 ## Step 1: Download the scripts and input files  
 
-We provide a [zip file](https://github.com/gems-uff/pypofacets/blob/master/PyPOFacetsReproducibilityPackage.zip?raw=true) containing the three versions of PyPOFacets (monolithic annotated for YesWorkflow, monolithic with no annotation, and modular), two input files to load the running's parameters and two folders with the 3d models, BOX and PLATE. Download and unzip this package. If you prefer, you can download each file separately, as follows: 
+We provide a [zip file](https://github.com/gems-uff/pypofacets/blob/master/PyPOFacetsReproducibilityPackage.zip?raw=true) containing the three versions of PyPOFacets (monolithic annotated for YesWorkflow, monolithic with no annotation, and modular), two input files to load the running's parameters and two folders with the 3d models, BOX, and PLATE. Download and unzip this package. If you prefer, you can download each file separately, as follows: 
 
 * [PyPOFacets' scripts](https://github.com/gems-uff/pypofacets/wiki/The-Python-scripts)
 * Input file [input_data_file_001.dat](https://github.com/gems-uff/pypofacets/blob/master/input_data_file_001.dat)
@@ -56,7 +56,7 @@ Steps 2 and 3 run the script and collect provenance. To generate the provenance 
 $ now list
 ``
 
-Once you know which trial you are interested in, you can run the following command to generate the a .dot file containing the provenance graph of that trial. In the command below please replace TRIAL by the trial number, and `graph.dot` by the desired output file name. 
+Once you know which trial you are interested in, you can run the following command to generate a .dot file containing the provenance graph of that trial. In the command below please replace TRIAL by the trial number, and `graph.dot` by the desired output file name. 
 
 ``
 $ now dataflow TRIAL > graph.dot
@@ -87,5 +87,36 @@ $ dot -T png graph1.dot -o graph1.png
 ## Step 5: Generate the YesWorkflow graph 
  
 The YesWorkflow monolithic script is the same monolithic_pypofacets.py. The only difference is that it contains YesWorkflow annotations. Thus, the provenance of both scripts is the same on noWorkflow. To generate the corresponding YesWorkflow graph, the easiest way is to copy the [annotated YesWorkflow script](https://github.com/gems-uff/pypofacets/blob/master/yw_monolithic_pypofacets.py) and paste it into the [YesWorkflow Web Editor](http://absflow.westus.cloudapp.azure.com).
+
+## Step 6: Optimizing graph visualization (optional)
+
+For the purpose of optimizing graph visualization, one optional step is to modify and add some parameters in the .dot file.
+
+After performing the step 4, open the .dot files, and to:
+- The monolithic case, change the first few lines from:
+
+``
+digraph dependency {
+    rankdir=RL;
+    node[fontsize=True]
+``
+
+to
+
+``
+digraph dependency {
+    rankdir=BT;
+    ranksep=1;
+    fontname=Helvetica;
+    node[fontsize=True]
+``
+
+And after, save the .dot files and perform again the commands with dataflow in step 4 to generate the graph with a optimizing view.
+
+
+
+
+
+
 
 
