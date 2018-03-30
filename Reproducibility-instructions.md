@@ -1,15 +1,18 @@
 ## Pre-conditions
 To be able to run our scripts, please make sure you have noWorkflow. Installation instructions are available at the [noWorkflow's page](https://github.com/gems-uff/noworkflow). NoWorkflow current stable version works on Python version 2.7.
 
-In addition, as in most scientific experiments in Python, you need to install Python [NumPy](http://www.numpy.org) and [Matplotlib](https://matplotlib.org) libraries.
+In addition, as in most scientific experiments in Python, you need to install the Python [NumPy](http://www.numpy.org) and [Matplotlib](https://matplotlib.org) libraries.
 
-NumPy is the fundamental package for scientific computing with Python, provide capabilities to easily manipulating numbers and specific data structures to use in your experiments.
+NumPy is the fundamental package for scientific computing with Python. It provides capabilities to easily manipulating numbers and specific data structures. Matplotlib is the main Python library to plot data and generate graphs.
 
-Matplotlib is the main Python library to plot data and generate graphs in your Python experiments.
+You can use the [pip package manager](https://pip.pypa.io/en/stable) to install NumPy and Matplotbli by typing the following commands (you may need to run them with administrator privilegies): 
 
-The easiest way to install NumPy and Matplotlib is through [pip package manager](https://pip.pypa.io/en/stable), typing the commands ``pip install numpy`` and ``pip install matplotlib``. Pip is the main package management system used to install and manage software packages written in Python.
+``
+$ pip install numpy
+$ pip install matplotlib
+``
 
-PS: Could be necessary run the previous commands with administrator privileges. 
+Pip is the main package management system used to install and manage software packages written in Python.
 
 ## Step 1: Download the scripts and input files  
 
