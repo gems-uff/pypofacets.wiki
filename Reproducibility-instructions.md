@@ -28,7 +28,7 @@ To run the monolithic script, please use noWorkflow. In the following command, p
 
     $ now run -e Tracer monolithic_pypofacets.py MODEL input_data_file_00x.dat
 
-The `-e Tracer` option tell noWorkflow we want to capture variable values using Program Slicing (please check the [noWorkflow IPAW 2016 paper](https://github.com/gems-uff/noworkflow/raw/master/docs/ipaw2016b.pdf) for details). There are also other execution options (you can check then by using `now run -h`), but in our paper, we ran this exact command: 
+The `-e Tracer` option tells noWorkflow we want to capture variable values using Program Slicing (please check the [noWorkflow IPAW 2016 paper](https://github.com/gems-uff/noworkflow/raw/master/docs/ipaw2016b.pdf) for details). There are also other execution options (you can check then by using `now run -h`), but in our paper, we ran this exact command: 
 
     $ now run -e Tracer monolithic_pypofacets.py BOX input_data_file_002.dat
 
@@ -44,11 +44,11 @@ In the paper, the exact command we run was the following:
 
 ## Step 4: Generate provenance graphs 
 
-Steps 2 and 3 run the script and collect provenance. To generate the provenance graphs of these executions, you need to use the `now dataflow` command. This command receives as input the trial number. If you just run the two scripts once, in the order they appear here, Step 2 will generate Trial 1, and Step 3 will generate Trial 2. If you run them more than once, then you will need to know the trial number you are interested in. You can use the `now list` command to get a list of all the available trials. 
+Steps 2 and 3 run the script and collect provenance. To generate the provenance graphs of these executions, please use the `now dataflow` command. This command receives the trial number as input. If you just run the two scripts once, in the same order they appear here, Step 2 will generate Trial 1, and Step 3 will generate Trial 2. If you run them more than once, then you will need to know the trial number you are interested in. You can use the `now list` command to get a list of all the available trials. 
 
     $ now list
 
-Once you know which trial you are interested in, you can run the following command to generate a .dot file containing the provenance graph of that trial. In the command below please replace TRIAL by the trial number, and `graph.dot` by the desired output file name. 
+Once you know which trial you are interested in, you can run the following command to generate a .dot file containing the provenance graph of that trial. In the command below please replace `TRIAL` by the trial number, and `graph.dot` by the desired output file name. 
 
     $ now dataflow TRIAL > graph.dot
 
@@ -64,7 +64,7 @@ The file `graph2.dot` contains the provenance of the modular script.
 
 The `now dataflow` command provides some filter parameters that you can play with. Please check the options with `now dataflow -h`. 
 
-You can now use [Graphviz](https://www.graphviz.org) to generate a PNG or SVG, for instance. The following command transforms `graph1.dot` into a PNG file:
+You can now use [Graphviz](https://www.graphviz.org) to generate a PNG or SVG file, for instance. The following command transforms `graph1.dot` into a PNG file:
 
     $ dot -T png graph1.dot -o graph1.png
 
