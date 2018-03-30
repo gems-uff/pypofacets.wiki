@@ -10,7 +10,7 @@ You can use the [pip package manager](https://pip.pypa.io/en/stable) to install 
     $ pip install numpy
     $ pip install matplotlib
 
-Pip is the main package management system used to install and manage software packages written in Python.
+Pip is the built-in Python package management system used to install and manage software packages written in Python.
 
 ## Step 1: Download the scripts and input files  
 
